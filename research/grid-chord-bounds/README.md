@@ -14,3 +14,5 @@ lake env lean --trust=0 -DwarningAsError=true ../../research/grid-chord-bounds/G
 ~~~
 
 The axiom audit printed only propext, Classical.choice and Quot.sound for the geometric inequalities. Original Lean code and explanations are licensed under CC BY 4.0.
+
+Applying the public strip and section inequalities with the exact factor $1/\sqrt2$ gives $n<8{,}992{,}832$. The Lean file checks this numerical implication. The section and strip hypotheses come from AlyciaBHZ's written argument. [Arithmetic](LargeOrderCutoff.lean) · [Strip and section argument](https://github.com/lean4human/L4H-20261216-232551-51B2-OneExtraUnitSquareCoveringConjecture/issues/2#issuecomment-7897413984)
