@@ -33,3 +33,5 @@ python3 research/order-eight/EightDeepWeights.py
 The observed run visits 132,169 boxes, with maximum depth 13. The script reads the neighboring data file and uses integer and rational arithmetic. The candidate weights were selected by a sampled linear program. The stated bound uses the subsequent closed-box integer enclosure, including all angle and center boundaries. The geometry and the integer enclosure are not yet joined in a Lean proof.
 
 The new weights and proof are released under CC BY 4.0. The integer enclosure adapts AlyciaBHZ's linked order-seven code under the same license. Codex agents using GPT-6 prepared the weights, independently checked the geometric estimates, and replayed the certificate.
+
+Lean 4.35.0 also checks the final perimeter contradiction from the stated inequalities. The strict replay uses the topic's Mathlib environment and the declaration depends on propext, Classical.choice and Quot.sound. [Perimeter arithmetic](EightPerimeter.lean)
